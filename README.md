@@ -13,7 +13,7 @@
 ## 📣 News
 
 - **[2026/12/24] Code release.** We have open-sourced the [S²DB-Net model](src/models/s2dbnet.py), [training script](src/train.py), [evaluation script](src/evaluate.py) and [city configurations](src/configs) for New York City, Berlin and Seattle.
-- **Dataset.** We are preparing a separate release of [CV-Sidewalk on Hugging Face](https://huggingface.co/datasets/edged/CV-Sidewalk). The dataset archives are pending publication.
+- **[2026/12/24] Dataset release.** [CV-Sidewalk](https://huggingface.co/datasets/edged/CV-Sidewalk) is now publicly available on Hugging Face with 53,225 samples from New York City, Berlin and Seattle.
 - **[2026/7/22]** Our paper is now officially online in ISPRS Journal of Photogrammetry and Remote Sensing.
 
 ## 📝 Abstract
@@ -28,7 +28,7 @@ The [installation guide](docs/installation.md) covers the Linux environment, GPU
 
 ### CV-Sidewalk
 
-CV-Sidewalk pairs a satellite image and a street-view panorama of the same location with a binary sidewalk mask in the satellite view. The [dataset repository](https://huggingface.co/datasets/edged/CV-Sidewalk) will host the satellite images, masks and lists of matching panorama filenames. Obtain the panorama JPEGs separately from an authorized source.
+CV-Sidewalk pairs a satellite image and a street-view panorama of the same location with a binary sidewalk mask in the satellite view. The [dataset repository](https://huggingface.co/datasets/edged/CV-Sidewalk) provides the satellite images, masks and lists of matching panorama filenames. Obtain the panorama JPEGs separately from an authorized source.
 
 ### Dataset Preparation
 
